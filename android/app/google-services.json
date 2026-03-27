@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "213312888196",
+    "firebase_url": "https://sach-c0ade-default-rtdb.firebaseio.com",
+    "project_id": "sach-c0ade",
+    "storage_bucket": "sach-c0ade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213312888196:android:70efa13b4608c094ee51d1",
+        "android_client_info": {
+          "package_name": "com.example.quanlysach"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "213312888196-i038vfnfd45n0i1ojevns27llmt2mdbk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.quanlysach",
+            "certificate_hash": "d5af433b405c9722abbee4d3cc6a96e9af5827c9"
+          }
+        },
+        {
+          "client_id": "213312888196-u1hrv4pbb6u4ojq80q4p406mu26k1val.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuinWZArLWjfUu79v37FbY37pSPSQ7pos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "213312888196-u1hrv4pbb6u4ojq80q4p406mu26k1val.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "213312888196-paekqqbkbfg6o0k8ecupfeuqcfr4rsg0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.quanlysach"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
